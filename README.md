@@ -2,7 +2,7 @@
 
 <p align="center">
   Master's student in Data Science · football analytics<br>
-  Milan, Italy · open to relocating in Europe
+  Milan, Italy 
 </p>
 
 <p align="center">
