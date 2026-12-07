@@ -1,8 +1,8 @@
 <h1 align="center">Lorenzo Triolo</h1>
 
 <p align="center">
-  Master's student in Data Science · football analytics<br>
-  Milan, Italy 
+  Data Science master's student · Bayesian modelling, machine learning, knowledge graphs<br>
+  Milan, Italy · open to relocating in Europe
 </p>
 
 <p align="center">
@@ -13,11 +13,13 @@
 
 ---
 
-I'm in the second year of a master's in Data Science at Milano-Bicocca, after a bachelor's in statistics. Most of my projects are about football: team ratings, player ratings, tournament simulations. I also coached youth football for seven years, until June 2026.
+I'm in the second year of a master's in Data Science at Milano-Bicocca (average 29/30), after a bachelor's in statistics. I like projects that run from raw data to a model someone can use: Bayesian modelling, machine learning, NLP and knowledge graphs, plus the pipelines that feed them.
 
-At the moment I'm on exchange at TU Wien until February 2027, and I'm looking for an internship starting in February or March 2027 that could also host my master's thesis.
+Football is where I've done the most. I also coached youth teams for seven years, until June 2026. The rest of my projects cover finance, text, spatial data and chess engines.
 
-### What I'm working on
+I'm on exchange at TU Wien until February 2027 and looking for a data science or ML internship from early 2027 that could host my master's thesis. The topics I'd like are geostatistics and time series, Bayesian modelling, or GraphRAG and LLMs over knowledge graphs. Other proposals are welcome.
+
+### Football analytics
 
 **U17 World Cup 2026.** Bayesian team ratings that are refitted after every round, a simulation that plays the rest of the tournament 20,000 times, and player ratings by role that account for minutes, opponent strength and possession. It ends up as a scouting site in Italian, English and Spanish.
 [Code](https://github.com/lorenzotriolo/u17-world-cup-analytics) · [Paper](https://github.com/lorenzotriolo/u17-world-cup-analytics/blob/main/U17_World_Cup_2026_paper.pdf)
@@ -28,19 +30,33 @@ At the moment I'm on exchange at TU Wien until February 2027, and I'm looking fo
 **Serie A 2024/25.** Does keeping the ball pay off? Four tactical archetypes from K-Means and a look at how Napoli won the league.
 [Report](https://github.com/lorenzotriolo/DataVisualization-Project/blob/main/Presentation/LorenzoTriolo-DataViz.pdf) · [Code](https://github.com/lorenzotriolo/DataVisualization-Project)
 
-### Other projects
+### Beyond football
 
 | Project | What it is |
 |---|---|
-| [Coaching text mining](https://github.com/lorenzotriolo/Coaching_TextMining) | Post-training notes from my U12 team, scored with an Italian BERT model |
-| [ACLED GraphRAG](https://github.com/lorenzotriolo/Data-Semantics) | Knowledge graph of 91,893 Middle East conflict events with SPARQL and GraphRAG question answering |
-| [Financial profiles and fraud risk](https://github.com/lorenzotriolo/DS_Lab) | Bank of Italy survey data: clustering, SHAP and a cost-sensitive fraud model |
+| [ACLED GraphRAG](https://github.com/lorenzotriolo/Data-Semantics) | OWL ontology and a GraphRAG pipeline (Leiden, SPARQL) over 91,893 conflict events, for multi-hop question answering |
+| Bayesian ratings for chess engines | Elo-style model in Stan on lichess games, with time-control effects, posterior predictive checks and a custom MCMC sampler (TU Wien) |
+| [Crypto news pipeline](https://github.com/lorenzotriolo/DataMan-Project) | News and prices streamed through Kafka into MongoDB, with FinBERT scoring the sentiment of each article |
 | [Portfolios under geopolitical stress](https://github.com/lorenzotriolo/Financial-Market-Analytics) | Markowitz, Michaud and Black-Litterman compared on ETFs, 2010 to 2026 |
-| [Student lifestyle and grades](https://github.com/lorenzotriolo/MachineLearning-Project) | Predicting pass or fail for 674 students in KNIME |
-| [CO2 and sea level](https://github.com/lorenzotriolo/TimeSeries_CO2-GMSL_Analysis_Thesis) | Bachelor's thesis, time series in R |
+| [Financial profiles and fraud risk](https://github.com/lorenzotriolo/DS_Lab) | Bank of Italy survey data: clustering, SHAP and a cost-sensitive fraud model |
+| Madrid Airbnb | Spatial autocorrelation and listing segmentation with GeoPandas |
+| Hybrid Amazon recommender | TF-IDF and BERT embeddings combined in one recommender |
+| [CO2 and sea level](https://github.com/lorenzotriolo/TimeSeries_CO2-GMSL_Analysis_Thesis) | Bachelor's thesis on SARIMA, VAR and VECM models |
+| [Coaching text mining](https://github.com/lorenzotriolo/Coaching_TextMining) | Post-training notes from my U12 team, scored with an Italian BERT model |
 
-The full list, with the TU Wien and UC3M work, is on [the website](https://lorenzotriolo.github.io/#projects).
+In May 2026 I also took part in the ING Italia Tech Hackathon, with ideas for using generative AI to make banking more accessible to people with disabilities.
+
+The full list is on [the website](https://lorenzotriolo.github.io/#projects).
+
+### Background
+
+- M.Sc. Data Science, Milano-Bicocca, since 2025 (GPA 3.87/4)
+- Exchange semester at TU Wien, October 2026 to February 2027
+- B.Sc. Statistical and Economic Sciences, Milano-Bicocca, 109/110
+- Exchange semester at Universidad Carlos III de Madrid, 2024/25
+- Summer school in Sports Economics & Analytics, Aarhus University, 2025
+- Italian (native), English (C1, IELTS 7.5), Spanish (B2)
 
 ### Tools
 
-Python (pandas, scikit-learn, PyTorch, PyMC, GeoPandas), R, SQL, SPARQL, Stan, DuckDB, MongoDB, Neo4j, Kafka, Docker, Git, mplsoccer, Streamlit, Power BI, Tableau.
+Python (pandas, NumPy, scikit-learn, PyTorch, PyMC, GeoPandas), R, SQL, SPARQL, Stan, DuckDB, MongoDB, Neo4j, Kafka, Docker, Git, Streamlit, Power BI, Tableau.
