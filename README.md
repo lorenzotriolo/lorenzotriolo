@@ -21,8 +21,8 @@ I'm on exchange at TU Wien until February 2027 and looking for a data science or
 
 ### Football analytics
 
-**U17 World Cup 2026.** Bayesian team ratings that are refitted after every round, a simulation that plays the rest of the tournament 20,000 times, and player ratings by role that account for minutes, opponent strength and possession. It ends up as a scouting site in Italian, English and Spanish.
-[Code](https://github.com/lorenzotriolo/u17-world-cup-analytics) · [Paper](https://github.com/lorenzotriolo/u17-world-cup-analytics/blob/main/U17_World_Cup_2026_paper.pdf)
+**U17 World Cup 2026.** Bayesian team ratings that are refitted after every round, a simulation that plays the rest of the tournament 20,000 times, and player ratings by role that account for minutes, opponent strength and possession. The results are on a live scouting site in Italian, English and Spanish.
+[Site](https://lorenzotriolo.github.io/u17-world-cup-analytics/) · [Code](https://github.com/lorenzotriolo/u17-world-cup-analytics) · [Paper](https://github.com/lorenzotriolo/u17-world-cup-analytics/blob/main/U17_World_Cup_2026_paper.pdf)
 
 **World Cup 2026 dashboard.** A freelance job for a DAZN journalist: a Python pipeline with 50+ tactical metrics for all 48 qualified teams, turned into an interactive dashboard by a team of four.
 [Dashboard](https://lorenzozanotti.github.io/mondiale_2026/)
