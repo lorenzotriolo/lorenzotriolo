@@ -17,11 +17,11 @@ I'm in the second year of a master's in Data Science at Milano-Bicocca (average 
 
 Football is where I've done the most. I also coached youth teams for seven years, until June 2026. The rest of my projects cover finance, text, spatial data and chess engines.
 
-I'm on exchange at TU Wien until February 2027 and looking for a data science or ML internship from early 2027 that could host my master's thesis. The topics I'd like are geostatistics and time series, Bayesian modelling, or GraphRAG and LLMs over knowledge graphs. Other proposals are welcome.
+I'm on exchange at TU Wien until February 2027 and looking for a data science or ML internship of three to six months from March 2027 that could host my master's thesis. The topics I'd like are geostatistics and time series, Bayesian modelling, or GraphRAG and LLMs over knowledge graphs. Other proposals are welcome.
 
 ### Football analytics
 
-**U17 World Cup 2026.** Bayesian team ratings that are refitted after every round, a simulation that plays the rest of the tournament 20,000 times, and player ratings by role that account for minutes, opponent strength and possession. The results are on a live scouting site in Italian, English and Spanish.
+**U17 World Cup 2026: who really stood out?** A scouting project on the FIFA U-17 World Cup. It rates 1,008 players within their role, with intervals and adjusted for minutes, opponent strength and possession. It uses my own xG model, judges goalkeepers on goals prevented, flags 27 hidden gems from small nations and little-known clubs, and finds similar players. Behind it sit Bayesian team ratings refitted after every round and a 20,000-run simulation: Italy won at 5.9% before kick-off, and Brazil, the strongest team on my ratings, went out against Italy on penalties. The paper asks how much of a youth tournament is level and how much is luck. It runs as a live scouting site in Italian, English and Spanish.
 [Site](https://lorenzotriolo.github.io/u17-world-cup-analytics/) · [Code](https://github.com/lorenzotriolo/u17-world-cup-analytics) · [Paper](https://github.com/lorenzotriolo/u17-world-cup-analytics/blob/main/U17_World_Cup_2026_paper.pdf)
 
 **World Cup 2026 dashboard.** A freelance job for a DAZN journalist: a Python pipeline with 50+ tactical metrics for all 48 qualified teams, turned into an interactive dashboard by a team of four.
