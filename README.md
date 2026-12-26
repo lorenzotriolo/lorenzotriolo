@@ -21,8 +21,17 @@ I'm on exchange at TU Wien until February 2027 and looking for a data science or
 
 ### Football analytics
 
-**U17 World Cup 2026: who really stood out?** A scouting project on the FIFA U-17 World Cup. It rates 1,008 players within their role, with intervals and adjusted for minutes, opponent strength and possession. It uses my own xG model, judges goalkeepers on goals prevented, flags 27 hidden gems from small nations and little-known clubs, and finds similar players. Behind it sit Bayesian team ratings refitted after every round and a 20,000-run simulation: Italy won at 5.9% before kick-off, and Brazil, the strongest team on my ratings, went out against Italy on penalties. The paper asks how much of a youth tournament is level and how much is luck. It runs as a live scouting site in Italian, English and Spanish.
+**U17 World Cup 2026: who really stood out?** A scouting project built while the tournament was on. It rates 1,008 players within their role, adjusted for minutes, opponent strength and possession, each with a 90% interval. It has my own xG model, goalkeepers judged on goals prevented and 27 hidden gems. Bayesian team models and a 20,000-run simulation sit behind it: Italy won at 5.9% before kick-off.
 [Site](https://lorenzotriolo.github.io/u17-world-cup-analytics/) · [Code](https://github.com/lorenzotriolo/u17-world-cup-analytics) · [Paper](https://github.com/lorenzotriolo/u17-world-cup-analytics/blob/main/U17_World_Cup_2026_paper.pdf)
+
+**Off-ball run value.** What a run without the ball costs, and what it gives when the pass goes elsewhere, on 20 A-League matches (SkillCorner open data). 59% of the high-speed metres in logged runs belong to runs no pass targeted. The effect on team-mates' space is compatible with zero, and two of my own checks failed. I report both.
+[App](https://lorenzotriolo.github.io/off-ball-run-value/app/) · [Code](https://github.com/lorenzotriolo/off-ball-run-value) · [Paper](https://github.com/lorenzotriolo/off-ball-run-value/blob/main/report/report.pdf)
+
+**My January window.** A transfer window for all 20 Serie A clubs that starts from team problems: 88 diagnosed, 42 signings, 46 solved without buying. Candidates come from 31 leagues, with scores corrected for league strength on 736 players who changed league.
+[Document](https://github.com/lorenzotriolo/my-january-window/blob/main/my-january-window.pdf) · [Code](https://github.com/lorenzotriolo/my-january-window)
+
+**FM23 Scout with LLM agent.** A scouting app over 87,163 Football Manager 2023 players: wonderkids, hidden gems, comparisons and an AI scout that writes and shows its own pandas code. Potential is hidden in the game, so the app estimates it. 157 tests and an evaluation of the agent on held-out questions.
+[Code](https://github.com/lorenzotriolo/fm_scout_agent)
 
 **World Cup 2026 dashboard.** A freelance job for a DAZN journalist: a Python pipeline with 50+ tactical metrics for all 48 qualified teams, turned into an interactive dashboard by a team of four.
 [Dashboard](https://lorenzozanotti.github.io/mondiale_2026/)
